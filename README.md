@@ -171,9 +171,9 @@ I'm always interested in connecting with developers, collaborating on interestin
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Projects-181717?style=for-the-badge&logo=github)](https://github.com/anshumanat)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Projects-181717?style=for-the-badge&logo=github)](https://github.com/ANSHUMAN-tech998)
 
-[![Email](https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshumanat7898@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshumanat258@gmail.com)
 
 **Building. Learning. Improving. Repeating.** 🚀
 
