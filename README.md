@@ -10,10 +10,10 @@
 
 *Building intelligent applications, exploring cloud technologies, and turning ideas into working software.*
 
-[![Profile Views](https://komarev.com/ghpvc/?username=anshumanat&label=PROFILE+VIEWS&color=6366f1&style=for-the-badge)](https://github.com/anshumanat)
+[![Profile Views](https://komarev.com/ghpvc/?username=anshumanat&label=PROFILE+VIEWS&color=6366f1&style=for-the-badge)](https://github.com/ANSHUMAN-tech998)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anshumanat)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshumanat7898@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANSHUMAN-tech998)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshumanat258@gmail.com)
 
 </div>
 
