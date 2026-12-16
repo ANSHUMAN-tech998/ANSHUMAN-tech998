@@ -137,9 +137,6 @@ An AI-powered document analysis application designed to make working with large 
 
 ## 📈 Contribution Activity
 
-
-## 🐍 Contribution Activity
-
 <div align="center">
   <picture>
     <source
