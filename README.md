@@ -137,10 +137,25 @@ An AI-powered document analysis application designed to make working with large 
 
 ## 📈 Contribution Activity
 
+
+## 🐍 Contribution Activity
+
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anshumanat&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/anshumanat/anshumanat/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/anshumanat/anshumanat/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/anshumanat/anshumanat/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
 </div>
 
 ---
