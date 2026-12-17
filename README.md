@@ -4,7 +4,7 @@
 
 <img src="./assets/banner.png" width="100%" alt="Anshuman Tiwari - Building Intelligent Systems"/>
 
-# Hi there, I'm Anshuman 👋
+# Hi there, I'm Anshuman 
 
 ### Computer Science Student | Software Developer | AI Enthusiast
 
@@ -19,32 +19,32 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I'm a Computer Science and Engineering student at **K. J. Somaiya Institute of Technology, Mumbai**, passionate about software development and emerging technologies.
 
-- 💻 Interested in building practical software solutions.
-- 🤖 Exploring Artificial Intelligence, Machine Learning and LLM-powered applications.
-- ☁️ Learning Cloud Computing, Multi-Cloud Architecture and DevOps.
-- ⚙️ Working with backend systems, APIs and full-stack applications.
-- 🧠 Improving problem-solving and competitive programming skills.
-- 🌱 Always learning, experimenting and building.
+-  Interested in building practical software solutions.
+-  Exploring Artificial Intelligence, Machine Learning and LLM-powered applications.
+-  Learning Cloud Computing, Multi-Cloud Architecture and DevOps.
+-  Working with backend systems, APIs and full-stack applications.
+-  Improving problem-solving and competitive programming skills.
+-  Always learning, experimenting and building.
 
 ---
 
-## 🔭 Currently Exploring
+##  Currently Exploring
 
 <table>
 <tr>
 <td width="50%">
 
-### 🤖 AI & Machine Learning
+###  AI & Machine Learning
 Exploring intelligent applications, image prediction, LLMs and AI-powered automation.
 
 </td>
 <td width="50%">
 
-### ☁️ Cloud & DevOps
+###  Cloud & DevOps
 Learning cloud deployment, Docker, infrastructure and multi-cloud environments.
 
 </td>
@@ -52,13 +52,13 @@ Learning cloud deployment, Docker, infrastructure and multi-cloud environments.
 <tr>
 <td width="50%">
 
-### ⚙️ Backend Engineering
+###  Backend Engineering
 Building APIs, server-side applications and database-driven systems.
 
 </td>
 <td width="50%">
 
-### 💻 Software Development
+###  Software Development
 Strengthening programming fundamentals, DSA and application development.
 
 </td>
@@ -67,9 +67,24 @@ Strengthening programming fundamentals, DSA and application development.
 
 ---
 
-## 🏆 Featured Projects
+##  Featured Projects
 
-### 🌐 Multi-Cloud AI
+** DeFake: Deepfake Detection**
+A deepfake detection project that analyses short face videos and images and estimates how likely they are to be manipulated, with a Streamlit web app for testing.
+
+- Extracts face crops from sampled video frames with MediaPipe and scores them with a frozen EfficientNet-B0 feature extractor and a logistic-regression head.
+- Aggregates frame scores into a video-level result against a validated threshold, with a frame-by-frame chart and the extracted face crops shown in the app.
+- Audited and rebuilt the original dataset labels (the first version had been trained on FAKE-only labels), re-split the data at video/source level with no leakage, and re-evaluated honestly (ROC-AUC about 0.95    and balanced accuracy about 0.82 on 53 held-out DFDC test videos, a small test set).
+
+Documented the limitations: it works best on DFDC-style clips and is not reliable on real webcam footage.
+Deployed as a Streamlit web app.
+
+Technologies: Python · PyTorch · timm (EfficientNet-B0) · MediaPipe · OpenCV · scikit-learn · Streamlit · DFDC dataset
+
+Links:https://defakev2.streamlit.app/
+Try the Live Demo on Streamlit
+
+###  Multi-Cloud AI
 
 An AI-powered multi-cloud monitoring and infrastructure management project.
 
@@ -79,7 +94,7 @@ An AI-powered multi-cloud monitoring and infrastructure management project.
 
 **Technologies:** Python · FastAPI · React · PostgreSQL · Docker · AWS · Azure
 
-#### 📄 AI Docs Smart Analysis
+####  AI Docs Smart Analysis
 
 An AI-powered document analysis application built using Google Gemini, designed to simplify document understanding and information extraction.
 
@@ -97,7 +112,7 @@ An AI-powered document analysis application built using Google Gemini, designed 
 - [View on Agensi Marketplace](https://www.agensi.io/skills/ai-docs-smart-analysis)
 
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Programming Languages
 
@@ -125,7 +140,7 @@ An AI-powered document analysis application built using Google Gemini, designed 
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -141,7 +156,7 @@ An AI-powered document analysis application built using Google Gemini, designed 
 
 ---
 
-## 🎓 Education
+##  Education
 
 **B.Tech – Computer Science and Engineering**
 
@@ -149,7 +164,7 @@ K. J. Somaiya Institute of Technology, Mumbai
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm always interested in connecting with developers, collaborating on interesting projects and exploring new technologies.
 
@@ -159,6 +174,6 @@ I'm always interested in connecting with developers, collaborating on interestin
 
 [![Email](https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshumanat258@gmail.com)
 
-**Building. Learning. Improving. Repeating.** 🚀
+**Building. Learning. Improving. Repeating.** 
 
 </div>
