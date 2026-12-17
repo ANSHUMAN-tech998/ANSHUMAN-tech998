@@ -79,17 +79,23 @@ An AI-powered multi-cloud monitoring and infrastructure management project.
 
 **Technologies:** Python · FastAPI · React · PostgreSQL · Docker · AWS · Azure
 
-### 📄 AI Docs Smart Analysis
+#### 📄 AI Docs Smart Analysis
 
-An AI-powered document analysis application designed to make working with large documents easier.
+An AI-powered document analysis application built using Google Gemini, designed to simplify document understanding and information extraction.
 
-- Summarizing large documents.
-- Asking questions about document contents.
-- Exploring chat-based and voice-based document interaction.
+- Generate structured summaries of large documents.
+- Ask questions and get answers based on document contents.
+- Explore chat-based and voice-enabled document interaction.
+- Extract key information, concepts and actionable insights.
+- **Published on the Agensi Marketplace:** Available as an AI-agent skill through compatible connected agents such as Claude.
 
-**Technologies:** Google AI Studio · AI · Document Processing
+**Technologies:** React · TypeScript · Google Gemini API · Google AI Studio · PDF.js · Document Processing
 
----
+**Links:**
+- [GitHub Repository](https://github.com/ANSHUMAN-tech998/AI-Docs-Smart-Analysis)
+- [Try on Google AI Studio](https://ai.studio/apps/drive/18xbodUZwKFMsg5MynQ1kIqoZdCXIuErC)
+- [View on Agensi Marketplace](https://www.agensi.io/skills/ai-docs-smart-analysis)
+
 
 ## 🛠️ Tech Stack
 
