@@ -69,7 +69,7 @@ Strengthening programming fundamentals, DSA and application development.
 
 ##  Featured Projects
 
-** DeFake: Deepfake Detection**
+###  DeFake – Deepfake Detection
 A deepfake detection project that analyses short face videos and images and estimates how likely they are to be manipulated, with a Streamlit web app for testing.
 
 - Extracts face crops from sampled video frames with MediaPipe and scores them with a frozen EfficientNet-B0 feature extractor and a logistic-regression head.
