@@ -140,22 +140,6 @@ An AI-powered document analysis application built using Google Gemini, designed 
 
 ---
 
-##  GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anshumanat&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshumanat&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=anshumanat&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ##  Education
 
 **B.Tech – Computer Science and Engineering**
